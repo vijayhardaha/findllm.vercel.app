@@ -219,13 +219,13 @@ Helper functions within the same file follow the same function JSDoc rules. Use 
 
 ## Scripts
 
-| Command            | Purpose                                |
-| ------------------ | -------------------------------------- |
-| `bun run dev`      | Start dev server (Turbopack)           |
-| `bun run build`    | Production build + next-sitemap        |
-| `bun run lint`     | ESLint check                           |
-| `bun run format`   | Prettier format                        |
-| `bun run typecheck` | TypeScript type check                |
-| `bun run indexnow` | Generate sitemap + run IndexNow script |
+| Command             | Purpose                                |
+| ------------------- | -------------------------------------- |
+| `bun run dev`       | Start dev server (Turbopack)           |
+| `bun run build`     | Production build + next-sitemap        |
+| `bun run lint`      | ESLint check                           |
+| `bun run format`    | Prettier format                        |
+| `bun run typecheck` | TypeScript type check                  |
+| `bun run indexnow`  | Generate sitemap + run IndexNow script |
 
 > **Always use `bun run <script>` or `bunx <command>` — never `npm run` or `npx`.**
