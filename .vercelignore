@@ -41,6 +41,7 @@
 # ----------------------------------------------------------------------
 # Project configuration used during deployment.
 !.vercel
+!vercel.json
 
 # ----------------------------------------------------------------------
 # Test Artifacts — Global (Any Depth)
