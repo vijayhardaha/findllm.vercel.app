@@ -225,7 +225,7 @@ Helper functions within the same file follow the same function JSDoc rules. Use 
 | `bun run build`    | Production build + next-sitemap        |
 | `bun run lint`     | ESLint check                           |
 | `bun run format`   | Prettier format                        |
-| `bun run tsc`      | TypeScript type check                  |
+| `bun run typecheck` | TypeScript type check                |
 | `bun run indexnow` | Generate sitemap + run IndexNow script |
 
 > **Always use `bun run <script>` or `bunx <command>` — never `npm run` or `npx`.**
